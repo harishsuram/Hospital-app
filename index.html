@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lifeline Care Hospital</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-heart-pulse"></i> Lifeline<span>Care</span>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#doctors">Doctors</a></li>
+                <li><a href="#appointment" class="btn-nav">Book Appointment</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Your Health Is Our Top Priority</h1>
+            <p>Providing world-class medical services with state-of-the-art technology and compassionate care.</p>
+            <a href="#appointment" class="btn-primary">Get Started Today</a>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <h2 class="section-title">Our Medical Services</h2>
+        <div class="services-container">
+            <div class="service-card">
+                <i class="fa-solid fa-truck-medical"></i>
+                <h3>Emergency Care</h3>
+                <p>24/7 emergency medical support with swift response and highly trained trauma teams.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-heart-pulse"></i>
+                <h3>Cardiology</h3>
+                <p>Comprehensive heart care, diagnostic testing, and advanced cardiovascular therapies.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-baby"></i>
+                <h3>Pediatrics</h3>
+                <p>Specialized healthcare and friendly environment for newborns, toddlers, and adolescents.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-microscope"></i>
+                <h3>Laboratory Tests</h3>
+                <p>Accurate and fast diagnostic testing using modern automated laboratory equipment.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="appointment" class="appointment">
+        <div class="appointment-box">
+            <h2>Book an Appointment</h2>
+            <p>Fill out the form below, and our team will contact you to confirm your slot.</p>
+            
+            <form id="bookingForm">
+                <div class="input-group">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" required placeholder="John Doe">
+                </div>
+
+                <div class="input-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" required placeholder="john@example.com">
+                </div>
+
+                <div class="row">
+                    <div class="input-group">
+                        <label for="department">Department</label>
+                        <select id="department" required>
+                            <option value="">Select Department</option>
+                            <option value="cardiology">Cardiology</option>
+                            <option value="pediatrics">Pediatrics</option>
+                            <option value="general">General Medicine</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="doctor">Doctor</label>
+                        <select id="doctor" required disabled>
+                            <option value="">Select a department first</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="input-group">
+                        <label for="date">Preferred Date</label>
+                        <input type="date" id="date" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="time">Preferred Time</label>
+                        <input type="time" id="time" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-submit">Confirm Booking</button>
+            </form>
+            <div id="formSuccess" class="success-message hidden"></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Lifeline Care Hospital. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
